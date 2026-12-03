@@ -1,0 +1,66 @@
+{
+  "train_rows": 30377,
+  "test_rows": 7595,
+  "test_period": [
+    "2017-11-16 23:00:00",
+    "2018-09-30 22:00:00"
+  ],
+  "thresholds": {
+    "low_max": 1227.0,
+    "high_min": 4934.0
+  },
+  "classification": {
+    "Baseline (same as now)": {
+      "Accuracy": 0.789466754443713,
+      "Precision": 0.789471146653945,
+      "Recall": 0.789466754443713,
+      "F1-score": 0.7894688175985852
+    },
+    "Decision Tree": {
+      "Accuracy": 0.9441737985516787,
+      "Precision": 0.9442037160962892,
+      "Recall": 0.9441737985516787,
+      "F1-score": 0.9441389273954571
+    },
+    "Random Forest": {
+      "Accuracy": 0.9444371296905859,
+      "Precision": 0.9446027407344377,
+      "Recall": 0.9444371296905859,
+      "F1-score": 0.9444545900165677
+    }
+  },
+  "regression": {
+    "Baseline (same as now)": {
+      "MAE": 582.6771560236998,
+      "RMSE": 807.1250732513319,
+      "R2": 0.831312771298691
+    },
+    "Random Forest Regressor": {
+      "MAE": 151.46807255347852,
+      "RMSE": 234.906660753528,
+      "R2": 0.9857113503260375
+    }
+  },
+  "rf_confusion_matrix": [
+    [
+      1776,
+      77,
+      0
+    ],
+    [
+      39,
+      3644,
+      141
+    ],
+    [
+      0,
+      165,
+      1753
+    ]
+  ],
+  "labels": [
+    "Low",
+    "Medium",
+    "High"
+  ]
+}

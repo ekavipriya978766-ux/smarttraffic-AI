@@ -1,0 +1,13 @@
+{
+  "Clear": 0,
+  "Clouds": 1,
+  "Drizzle": 2,
+  "Fog": 3,
+  "Haze": 4,
+  "Mist": 5,
+  "Rain": 6,
+  "Smoke": 7,
+  "Snow": 8,
+  "Squall": 9,
+  "Thunderstorm": 10
+}
